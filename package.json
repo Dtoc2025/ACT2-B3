@@ -1,0 +1,27 @@
+{
+  "name": "HT2_BIM3_DTOC",
+  "version": "1.0.0",
+  "description": "Calculo de IVA, Subtotal y Total con TypeScript",
+  "main": "dist/index.js",
+  "scripts": {
+    "dev": "npx  tsx src/index.ts",
+    "build": "tsc",
+    "start": "node dist/index.js"
+  },
+  "keywords": [
+    "typescript",
+    "iva",
+    "calculo"
+  ],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "@types/node": "^25.9.3",
+    "@types/prompt-sync": "^4.2.3",
+    "tsx": "^4.22.4",
+    "typescript": "^6.0.3"
+  },
+  "dependencies": {
+    "prompt-sync": "^4.2.0"
+  }
+}
